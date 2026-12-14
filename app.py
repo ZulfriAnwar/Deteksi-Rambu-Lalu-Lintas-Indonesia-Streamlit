@@ -23,29 +23,73 @@ st.set_page_config(**UI_CONFIG)
 
 # CSS custom untuk styling
 st.markdown("""
+
 <style>
+    /* Layout utama */
     .main {
         padding: 2rem;
     }
-    .stMetric {
-        background-color: #f0f2f6;
-        padding: 1rem;
-        border-radius: 0.5rem;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    }
+
+    /* Header */
     h1 {
-        color: #1f77e8;
+        color: #1f77e8 !important;
         text-align: center;
         margin-bottom: 2rem;
     }
+
+    /* Info Box */
     .info-box {
-        background-color: #e3f2fd;
-        padding: 1rem;
-        border-radius: 0.5rem;
-        border-left: 4px solid #1f77e8;
+        background-color: #e3f2fd !important;
+        color: #17365d !important;
+        padding: 1.2rem;
+        border-radius: 0.7rem;
+        border-left: 5px solid #1976d2;
         margin-bottom: 1rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        line-height: 1.7;
+    }
+
+    .info-box strong {
+        color: #0d47a1 !important;
+        font-size: 1.1rem;
+    }
+
+    /* Metric Cards */
+    [data-testid="stMetric"] {
+        background-color: #f0f4f8 !important;
+        padding: 1.2rem !important;
+        border-radius: 0.7rem !important;
+        border: 1px solid #d5e0eb !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Label Metric */
+    [data-testid="stMetricLabel"] {
+        color: #475569 !important;
+    }
+
+    [data-testid="stMetricLabel"] p {
+        color: #475569 !important;
+        font-weight: 600 !important;
+    }
+
+    /* Nilai Metric */
+    [data-testid="stMetricValue"] {
+        color: #1565c0 !important;
+    }
+
+    [data-testid="stMetricValue"] div,
+    [data-testid="stMetricValue"] p {
+        color: #1565c0 !important;
+        font-weight: 700 !important;
+    }
+
+    /* Metric Delta jika digunakan */
+    [data-testid="stMetricDelta"] {
+        color: #475569 !important;
     }
 </style>
+
 """, unsafe_allow_html=True)
 
 # ============================================================================
